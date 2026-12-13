@@ -669,4 +669,4 @@ window.GC_I18N_EN = {
  "Python et Flask pour l'API, pypdf pour lire les PDF, BeautifulSoup4 pour extraire une offre depuis un lien, ReportLab pour le bilan PDF, et un interface en JavaScript pur.": "Python and Flask for the API, pypdf to read PDFs, BeautifulSoup4 to extract an offer from a link, ReportLab for the PDF report, and a plain JavaScript interface.",
  "Un outil rapide qui entre PDF, lien ou texte collé, protège la vie privée (rien n'est envoyé ailleurs) et donne une décision claire : postuler, corriger ou passer.": "A fast tool that accepts a PDF, a link or pasted text, protects privacy (nothing is sent elsewhere) and gives a clear decision: apply, fix or skip.",
  "Voir le code sur GitHub": "View the code on GitHub",
-};
+};

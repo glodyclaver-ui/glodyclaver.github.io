@@ -324,4 +324,4 @@ self.addEventListener('message', event => {
     event.waitUntil(self.skipWaiting());
   }
 
-});
+});

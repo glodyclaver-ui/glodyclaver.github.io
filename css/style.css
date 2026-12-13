@@ -9640,3 +9640,29 @@ html[data-theme="dark"] .aboutme-tab-text small,
 html[data-theme="dark"] .certlang-item-geo span {
   color: #aebbd0;
 }
+
+
+/* ==========================================================================
+EN-TÊTE MOBILE : nom à gauche, langue + mode sombre à droite
+(remplace l'ancien centrage du nom ; à placer APRÈS les blocs « MOBILE »
+et « En-tête : boutons langue + thème »)
+========================================================================== */
+@media screen and (max-width: 768px) {
+  .header .nav {
+    justify-content: space-between;
+    padding-left: 1rem;
+    padding-right: 1.6rem;
+  }
+
+  .header .logo-content {
+    justify-content: flex-start;
+    margin-right: auto;
+  }
+
+  .header .contact-content.header-tools {
+    position: static;
+    transform: none;
+    margin-left: auto;
+    gap: 0.8rem;
+  }
+}
