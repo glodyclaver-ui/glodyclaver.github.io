@@ -67,6 +67,26 @@
                 "description":
                     "Professionnel de l'informatique spécialisé dans l'analyse de données, le développement logiciel et web, l'administration des bases de données et des réseaux informatiques, le support informatique ainsi que la conception UX/UI.",
 
+                "address": {
+                    "@type": "PostalAddress",
+                    "addressLocality": "Kinshasa",
+                    "addressCountry": "CD"
+                },
+
+                "homeLocation": {
+                    "@type": "Place",
+                    "name": "Kinshasa, République démocratique du Congo"
+                },
+
+                "sameAs": [
+                    "https://www.linkedin.com/in/glody-claver",
+                    "https://github.com/glodyclaver-ui",
+                    "https://x.com/ClaverGlody",
+                    "https://youtube.com/@glodyclaver"
+                ],
+
+                "knowsLanguage": ["fr", "en", "ln"],
+
                 "knowsAbout": [
 
                     "Data Analysis",
@@ -98,6 +118,75 @@
                     "Création graphique"
 
                 ]
+
+            },
+
+
+            // =================================================
+            // 2.1b SERVICE PROFESSIONNEL - OFFRES & ZONE DE SERVICE
+            // =================================================
+
+            {
+                "@type": "ProfessionalService",
+
+                "@id": SITE_URL + "#service",
+
+                "name": "Glody-Claver — Solutions digitales et informatiques",
+
+                "url": SITE_URL,
+
+                "image": LOGO_URL,
+
+                "description":
+                    "Création de sites web et de logiciels sur mesure, support informatique, bases de données, réseaux et design graphique à Kinshasa et à distance.",
+
+                "provider": {
+                    "@id": SITE_URL + "#person"
+                },
+
+                "address": {
+                    "@type": "PostalAddress",
+                    "addressLocality": "Kinshasa",
+                    "addressCountry": "CD"
+                },
+
+                "areaServed": [
+                    { "@type": "City", "name": "Kinshasa" },
+                    { "@type": "Country", "name": "République démocratique du Congo" }
+                ],
+
+                "availableLanguage": ["French", "English", "Lingala"],
+
+                "hasOfferCatalog": {
+                    "@type": "OfferCatalog",
+                    "name": "Offres et forfaits",
+                    "itemListElement": [
+                        {
+                            "@type": "Offer",
+                            "itemOffered": {
+                                "@type": "Service",
+                                "name": "Sites web et logiciels",
+                                "description": "Sites vitrine, boutiques, portails, logiciels de gestion et outils métier sur mesure, conception UX/UI, référencement et mise en ligne."
+                            }
+                        },
+                        {
+                            "@type": "Offer",
+                            "itemOffered": {
+                                "@type": "Service",
+                                "name": "Support informatique",
+                                "description": "Diagnostic et dépannage, installation et sécurisation des postes, réseau, sauvegardes et maintenance, sur place ou à distance."
+                            }
+                        },
+                        {
+                            "@type": "Offer",
+                            "itemOffered": {
+                                "@type": "Service",
+                                "name": "Data et bases de données",
+                                "description": "Modélisation et conception de bases de données, nettoyage et analyse de données, tableaux de bord."
+                            }
+                        }
+                    ]
+                }
 
             },
 

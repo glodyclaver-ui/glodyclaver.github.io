@@ -1913,15 +1913,15 @@ img {
 /* Remplacer les trois chemins par tes images réelles */
 
 #skill .skill-showcase-specifique .skill-showcase-image {
-    background-image: url("../images/travail/ton-travail17.png");
+    background-image: url("../images/travail/ton-travail17.webp");
 }
 
 #skill .skill-showcase-fondamentale .skill-showcase-image {
-    background-image: url("../images/travail/ton-travail16.png");
+    background-image: url("../images/travail/ton-travail16.webp");
 }
 
 #skill .skill-showcase-technique .skill-showcase-image {
-    background-image: url("../images/travail/ton-travail3.jpg");
+    background-image: url("../images/travail/ton-travail3.webp");
 }
 
 /* ==========================================================
@@ -9516,4 +9516,127 @@ html[data-theme="dark"] .parcours-photo .availability-badge { background: rgba(1
 @media (prefers-reduced-motion: reduce) {
   #skill .skill-showcase-card.sk-armed { opacity: 1; }
   #skill .skill-showcase-card.sk-in, #skill .skill-showcase-image, #skill .skill-showcase-icon, #skill .skill-showcase-number { animation: none !important; }
+}
+
+/* ==========================================================================
+LISIBILITÉ — ÉCHELLE DE TAILLES UNIQUE + CONTRASTES
+À coller TOUT À LA FIN de css/style.css (ou à charger après lui).
+
+Cause trouvée : <html> est à 62,5 % (1rem = 10px), mais une cinquantaine de
+règles ont été écrites comme si 1rem = 16px (0.75rem, 0.8rem, 0.85rem,
+0.9rem, 0.95rem…) → textes de 7,5 à 9,5px à côté de textes de 16px.
+
+Échelle (1rem = 10px) — aucune taille de texte sous 12px :
+  --fs-label   12px  étiquettes, badges, numéros, mentions
+  --fs-kicker  13px  titres de section en petites capitales, boutons, filtres
+  --fs-small   14px  textes secondaires (descriptions de cartes, méta)
+  --fs-text    15px  titres d'éléments, réponses FAQ, textes de carte
+  --fs-body    16px  texte courant
+========================================================================== */
+
+:root {
+  --fs-label: 1.2rem;
+  --fs-kicker: 1.3rem;
+  --fs-small: 1.4rem;
+  --fs-text: 1.5rem;
+  --fs-body: 1.6rem;
+
+  /* Dégradé de marque pour texte BLANC : #00d2ff → #0066ff donnait 1,8:1
+     (illisible). Ici ≥ 4,8:1 sur toute la surface. */
+  --grad-brand-strong: linear-gradient(135deg, #0066ff, #0050d8);
+}
+
+/* --- 1. 12px : étiquettes, badges, numéros --- */
+.carte-stat .label,
+.certlang-item-geo span,
+.certlang-text-level,
+.certlang-org,
+.heart-title,
+.heart-subtitle,
+.sub-item,
+.tech-badge,
+.tech-title,
+.case-tag,
+.aboutme-tab-text small,
+.home .partner-logo,
+.identity-tags li,
+.parcours-card .bento-header h3,
+.method-num,
+.skill-showcase-label,
+.availability-text,
+.lang-toggle-label {
+  font-size: var(--fs-label) !important;
+}
+
+/* --- 2. 13px : titres de section (kickers), boutons, filtres, étiquettes de champ --- */
+.sec-title,
+.section-title,
+.content-subtitle,
+.certlang-section-title,
+.faq-section-title-global,
+.services-section-title,
+.skill-section-kicker,
+.item-title-row span,
+.certlang-view-more-btn,
+.book-call-link,
+.hire-me-btn,
+.btn-cv,
+.case-open,
+.offer-cta,
+.deep-toggle-text,
+#portfolio #portfolio-flters li {
+  font-size: var(--fs-kicker) !important;
+}
+
+/* --- 3. 14px : textes secondaires --- */
+.faq-subtitle,
+.item-text,
+.parcours-card .block-location span,
+.aptitudes-card .single-service p,
+.block-description-company,
+.box p.description,
+.block-entity,
+.sec-subtitle,
+.skill-showcase-number {
+  font-size: var(--fs-small) !important;
+}
+
+/* --- 4. 15px : titres d'éléments et textes de carte --- */
+.faq-content p,
+.faq-title-text,
+.single-features p,
+.single-features h3,
+.certlang-text-meta h3,
+.certlang-node-content h3,
+.bento-header h3,
+.intro-text,
+.offer-list li,
+.skill-showcase-content p,
+.aboutme-empty p,
+.box h4.title a,
+.identity-text p,
+.parcours-side p {
+  font-size: var(--fs-text) !important;
+}
+
+/* --- 5. Contraste : texte blanc sur dégradé bleu --- */
+.btn-cv, .case-open, .offer-cta, .case-tag, .btn-main, .method-icon,
+.boutons-erreur, .lightbox-close-btn,
+#skill .skill-details-footer-close, #skill .skill-details-footer-close:hover,
+#portfolio #portfolio-flters li,
+#portfolio #portfolio-flters li:hover,
+.pf-details .single-service:hover i {
+  background: var(--grad-brand-strong);
+}
+
+#portfolio #portfolio-flters li.filter-active { background: #0066ff; color: #fff; }
+
+/* Petit texte gris trop pâle (#94a3b8 = 2,6:1) → 4,8:1 */
+.aboutme-tab-text small,
+.certlang-item-geo span {
+  color: #64748b;
+}
+html[data-theme="dark"] .aboutme-tab-text small,
+html[data-theme="dark"] .certlang-item-geo span {
+  color: #aebbd0;
 }

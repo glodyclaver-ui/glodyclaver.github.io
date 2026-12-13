@@ -1,11 +1,144 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
     <loc>https://glodyclaver-ui.github.io/glodyclaver.github.io/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://glodyclaver-ui.github.io/glodyclaver.github.io/images/portfolio/Logo/Tajir%20monde/logo1.webp</image:loc>
+      <image:title>Logo Tajir Monde, identité visuelle réalisée par Glody-Claver</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://glodyclaver-ui.github.io/glodyclaver.github.io/images/portfolio/Affiche/affiche3.webp</image:loc>
+      <image:title>Affiche de communication digitale n°1</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://glodyclaver-ui.github.io/glodyclaver.github.io/images/portfolio/Logo/Aleron/logo1.webp</image:loc>
+      <image:title>Logo Aleron, identité visuelle réalisée par Glody-Claver</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://glodyclaver-ui.github.io/glodyclaver.github.io/images/portfolio/Site-web/web1.webp</image:loc>
+      <image:title>Maquette de site web conçue par Glody-Claver, page n°1</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://glodyclaver-ui.github.io/glodyclaver.github.io/images/portfolio/Affiche/affiche2.webp</image:loc>
+      <image:title>Affiche de communication digitale n°2</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://glodyclaver-ui.github.io/glodyclaver.github.io/images/portfolio/Logo/geriatrie/logo1.webp</image:loc>
+      <image:title>Logo Gériatrie, identité visuelle réalisée par Glody-Claver</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://glodyclaver-ui.github.io/glodyclaver.github.io/images/portfolio/Logiciel/logi1.webp</image:loc>
+      <image:title>Capture d'écran d'un logiciel développé, interface n°1</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://glodyclaver-ui.github.io/glodyclaver.github.io/images/portfolio/Logiciel/logi2.webp</image:loc>
+      <image:title>Capture d'écran d'un logiciel développé, interface n°2</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://glodyclaver-ui.github.io/glodyclaver.github.io/images/portfolio/Affiche/affiche1.webp</image:loc>
+      <image:title>Affiche de communication digitale n°3</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://glodyclaver-ui.github.io/glodyclaver.github.io/images/portfolio/Logo/Parcours/Parcours.png</image:loc>
+      <image:title>Logo Parcours, identité visuelle réalisée par Glody-Claver</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://glodyclaver-ui.github.io/glodyclaver.github.io/images/portfolio/Logo/Honnette%20etablissement/LOGO%20HONNETTE%20ETABLISSEMENT%201.webp</image:loc>
+      <image:title>Logo Honnette établissement, identité visuelle réalisée par Glody-Claver</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://glodyclaver-ui.github.io/glodyclaver.github.io/images/portfolio/Logo/Decouverte%20Inspiration/Decouverte%20Inspiration.png</image:loc>
+      <image:title>Logo Découverte Inspiration, identité visuelle réalisée par Glody-Claver</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://glodyclaver-ui.github.io/glodyclaver.github.io/images/portfolio/Site-web/web10.webp</image:loc>
+      <image:title>Analyseur CV ATS : application web d'analyse et d'optimisation de CV par Glody-Claver</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://glodyclaver-ui.github.io/glodyclaver.github.io/images/portfolio/Logiciel/logi3.png</image:loc>
+      <image:title>Capture d'écran d'un logiciel développé, interface n°4</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://glodyclaver-ui.github.io/glodyclaver.github.io/images/portfolio/Logiciel/logi5.png</image:loc>
+      <image:title>Capture d'écran d'un logiciel développé, interface n°5</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://glodyclaver-ui.github.io/glodyclaver.github.io/images/portfolio/Logiciel/logi6.png</image:loc>
+      <image:title>Capture d'écran d'un logiciel développé, interface n°6</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://glodyclaver-ui.github.io/glodyclaver.github.io/images/portfolio/Logiciel/logi3-1.png</image:loc>
+      <image:title>Capture d'écran d'un logiciel développé, interface n°7</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://glodyclaver-ui.github.io/glodyclaver.github.io/images/portfolio/Site-web/web2.webp</image:loc>
+      <image:title>Maquette de site web conçue par Glody-Claver, page n°2</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://glodyclaver-ui.github.io/glodyclaver.github.io/images/portfolio/Site-web/web3.webp</image:loc>
+      <image:title>Maquette de site web conçue par Glody-Claver, page n°3</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://glodyclaver-ui.github.io/glodyclaver.github.io/images/portfolio/Site-web/web4.webp</image:loc>
+      <image:title>Maquette de site web conçue par Glody-Claver, page n°4</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://glodyclaver-ui.github.io/glodyclaver.github.io/images/portfolio/Site-web/web5.webp</image:loc>
+      <image:title>Maquette de site web conçue par Glody-Claver, page n°5</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://glodyclaver-ui.github.io/glodyclaver.github.io/images/portfolio/Site-web/web6.webp</image:loc>
+      <image:title>Matrix Skull Animation : animation web interactive à effet Matrix par Glody-Claver</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://glodyclaver-ui.github.io/glodyclaver.github.io/images/portfolio/Site-web/web8.webp</image:loc>
+      <image:title>BarCode Pro : application web de génération et de traçabilité de codes-barres par Glody-Claver</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://glodyclaver-ui.github.io/glodyclaver.github.io/images/portfolio/Site-web/web9.webp</image:loc>
+      <image:title>AuditSEO Pro : tableau de bord d'audit SEO et de performance web par Glody-Claver</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://glodyclaver-ui.github.io/glodyclaver.github.io/images/portfolio/Site-web/web11.webp</image:loc>
+      <image:title>NeuroSphère, forum de neurosciences du Pr Tharcisse Loseke Nembalemba : cours, livrets, QCM corrigés et figures 3D en ligne</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://glodyclaver-ui.github.io/glodyclaver.github.io/images/portfolio/support/Pochette_livret_papier_et_numerique.webp</image:loc>
+      <image:title>Glody-claver, support informatique : saisie, mise en forme et mise en ligne du livret Neuroanatomie clinique et organes des sen</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://glodyclaver-ui.github.io/glodyclaver.github.io/images/portfolio/support/Pochette_livret_face.webp</image:loc>
+      <image:title>Glody-Claver, designer : couverture et mise en page du livret Neuroanatomie clinique et organes des sens</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://glodyclaver-ui.github.io/glodyclaver.github.io/images/portfolio/Logo/Gestion%20entreprise/logo-gestion-entreprise.png</image:loc>
+      <image:title>Logo Gestion entreprise, identité visuelle réalisée par Glody-Claver</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://glodyclaver-ui.github.io/glodyclaver.github.io/images/portfolio/Logo/NeuroSphere/NeuroSphere.png</image:loc>
+      <image:title>Logo NeuroSphère, identité visuelle réalisée par Glody-Claver</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://glodyclaver-ui.github.io/glodyclaver.github.io/images/portfolio/Site-web/web12.webp</image:loc>
+      <image:title>Gestion des projets, de l'argent, du matériel et des équipes, pensée contre la corruption et les projets mal suivis</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://glodyclaver-ui.github.io/glodyclaver.github.io/images/portfolio/Site-web/web13.webp</image:loc>
+      <image:title>Gestion des projets, de l'argent, du matériel et des équipes, pensée contre la corruption et les projets mal suivis</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://glodyclaver-ui.github.io/glodyclaver.github.io/images/portfolio/Site-web/web14.webp</image:loc>
+      <image:title>Vigil - plateforme de sécurité et d'administration réseau</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://glodyclaver-ui.github.io/glodyclaver.github.io/images/portfolio/Site-web/web15.webp</image:loc>
+      <image:title>Vigil Gestion - plateforme, suit chaque équipement de sa commande à sa mise au rebut (QR code, attributions, garanties, amortissement)</image:title>
+    </image:image>
   </url>
 
   <url>

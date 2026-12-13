@@ -23,7 +23,7 @@
 // ============================================================
 
 const CACHE_PREFIX = 'glody_claver-portfolio-';
-const CACHE_VERSION = 'v19';
+const CACHE_VERSION = 'v20';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
 
 // Délai maximum d'attente du réseau avant de servir le cache (ms).
@@ -54,10 +54,10 @@ const ASSETS_TO_CACHE = [
   './css/style.css',
 
   // Polices locales (Poppins)
-  './css/fonts/Poppins-Light.ttf',
-  './css/fonts/Poppins-Regular.ttf',
-  './css/fonts/Poppins-Medium.ttf',
-  './css/fonts/Poppins-Bold.ttf',
+  './fonts/Poppins-Light.ttf',
+  './fonts/Poppins-Regular.ttf',
+  './fonts/Poppins-Medium.ttf',
+  './fonts/Poppins-Bold.ttf',
 
   // JavaScript
   './js/splash-init.js',
@@ -72,7 +72,7 @@ const ASSETS_TO_CACHE = [
 
   // Identité visuelle
   './images/CLAVER%20LOGO.png',
-  './images/about-me-2.png',
+  './images/about-me-2.webp',
   './images/og-cover.png',
   './images/favicon-48.png',
   './images/favicon-192.png',
