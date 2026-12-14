@@ -1804,9 +1804,9 @@ img {
 12. SECTION COMPÉTENCES REVISÉE 
 ========================================================================== */
 /* ==========================================================
-   SECTION COMPÉTENCES — CSS COMPLET
+   SECTION COMPÉTENCES - CSS COMPLET
    PARTIE 1/3
-   STRUCTURE — EN-TÊTE — CARTES PHOTOGRAPHIQUES
+   STRUCTURE - EN-TÊTE - CARTES PHOTOGRAPHIQUES
 ========================================================== */
 
 /* SECTION PRINCIPALE */
@@ -2150,9 +2150,9 @@ img {
 }
 
 /* ==========================================================
-   SECTION COMPÉTENCES — CSS COMPLET
+   SECTION COMPÉTENCES - CSS COMPLET
    PARTIE 2/3
-   TABLEAUX — COMPÉTENCES — NIVEAUX
+   TABLEAUX - COMPÉTENCES - NIVEAUX
 ========================================================== */
 
 /* ==========================================================
@@ -2665,9 +2665,9 @@ img {
 }
 
 /* ==========================================================
-   SECTION COMPÉTENCES — CSS COMPLET
+   SECTION COMPÉTENCES - CSS COMPLET
    PARTIE 3/3
-   RESPONSIVE — TABLETTES — MOBILES — ACCESSIBILITÉ
+   RESPONSIVE - TABLETTES - MOBILES - ACCESSIBILITÉ
 ========================================================== */
 
 /* ==========================================================
@@ -2961,7 +2961,7 @@ img {
 }
 
 /* ==========================================================
-   FIN DU CSS COMPLET — SECTION COMPÉTENCES
+   FIN DU CSS COMPLET - SECTION COMPÉTENCES
 ========================================================== */
 
 
@@ -9519,14 +9519,14 @@ html[data-theme="dark"] .parcours-photo .availability-badge { background: rgba(1
 }
 
 /* ==========================================================================
-LISIBILITÉ — ÉCHELLE DE TAILLES UNIQUE + CONTRASTES
+LISIBILITÉ - ÉCHELLE DE TAILLES UNIQUE + CONTRASTES
 À coller TOUT À LA FIN de css/style.css (ou à charger après lui).
 
 Cause trouvée : <html> est à 62,5 % (1rem = 10px), mais une cinquantaine de
 règles ont été écrites comme si 1rem = 16px (0.75rem, 0.8rem, 0.85rem,
 0.9rem, 0.95rem…) → textes de 7,5 à 9,5px à côté de textes de 16px.
 
-Échelle (1rem = 10px) — aucune taille de texte sous 12px :
+Échelle (1rem = 10px) - aucune taille de texte sous 12px :
   --fs-label   12px  étiquettes, badges, numéros, mentions
   --fs-kicker  13px  titres de section en petites capitales, boutons, filtres
   --fs-small   14px  textes secondaires (descriptions de cartes, méta)

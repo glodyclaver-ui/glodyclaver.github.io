@@ -1,6 +1,6 @@
 /*
  * ============================================================================
- * SCROLLREVEAL.JS — VERSION AMÉLIORÉE, DOCUMENTÉE ET COMPATIBLE
+ * SCROLLREVEAL.JS - VERSION AMÉLIORÉE, DOCUMENTÉE ET COMPATIBLE
  * Moteur basé sur ScrollReveal 4.0.9
  * ============================================================================
  * Auteur : Glody Claver
@@ -12,7 +12,7 @@
  *   - Limiter les traitements inutiles pendant le défilement.
  *   - Respecter la préférence système prefers-reduced-motion.
  *
- * UTILISATION — DANS LE JAVASCRIPT PRINCIPAL
+ * UTILISATION - DANS LE JAVASCRIPT PRINCIPAL
  *
  *   const sr = ScrollReveal({
  *       duration: 1400,
@@ -29,31 +29,31 @@
  *
  * TYPES D'EFFETS (à composer avec sr.reveal)
  *
- *  1. FONDU — FADE
+ *  1. FONDU - FADE
  *     L'élément passe progressivement de transparent à visible.
  *     { opacity: 0, distance: '0px' }
  *
- *  2. GLISSEMENT VERS LE HAUT — SLIDE UP
+ *  2. GLISSEMENT VERS LE HAUT - SLIDE UP
  *     L'élément arrive depuis le bas.
  *     { origin: 'bottom', distance: '45px' }
  *
- *  3. GLISSEMENT VERS LE BAS — SLIDE DOWN
+ *  3. GLISSEMENT VERS LE BAS - SLIDE DOWN
  *     L'élément arrive depuis le haut.
  *     { origin: 'top', distance: '45px' }
  *
- *  4. GLISSEMENT VERS LA DROITE — SLIDE RIGHT
+ *  4. GLISSEMENT VERS LA DROITE - SLIDE RIGHT
  *     L'élément arrive depuis la gauche.
  *     { origin: 'left', distance: '45px' }
  *
- *  5. GLISSEMENT VERS LA GAUCHE — SLIDE LEFT
+ *  5. GLISSEMENT VERS LA GAUCHE - SLIDE LEFT
  *     L'élément arrive depuis la droite.
  *     { origin: 'right', distance: '45px' }
  *
- *  6. ZOOM AVANT — ZOOM IN
+ *  6. ZOOM AVANT - ZOOM IN
  *     L'élément apparaît en s'agrandissant légèrement.
  *     { scale: 0.88, opacity: 0 }
  *
- *  7. ZOOM ARRIÈRE — ZOOM OUT
+ *  7. ZOOM ARRIÈRE - ZOOM OUT
  *     L'élément apparaît en diminuant légèrement.
  *     { scale: 1.12, opacity: 0 }
  *
@@ -61,7 +61,7 @@
  *     L'élément apparaît avec une rotation légère sur un ou plusieurs axes.
  *     { rotate: { x: 0, y: 0, z: 8 } }
  *
- *  9. APPARITION EN CASCADE — STAGGER
+ *  9. APPARITION EN CASCADE - STAGGER
  *     Les éléments d'un même groupe apparaissent les uns après les autres.
  *     { interval: 180 }
  *
@@ -246,7 +246,7 @@
 
 		if (this.constructor.debug && console) {
 			var report = "%cScrollReveal: " + message;
-			details.forEach(function (detail) { return (report += "\n — " + detail); });
+			details.forEach(function (detail) { return (report += "\n - " + detail); });
 			console.log(report, 'color: #ea654b;'); // eslint-disable-line no-console
 		}
 	}

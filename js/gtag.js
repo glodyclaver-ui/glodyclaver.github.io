@@ -5,7 +5,7 @@
 */
 
 // ============================================================
-// GOOGLE ANALYTICS 4 — MODE CONSENTEMENT AVANCÉ (RGPD)
+// GOOGLE ANALYTICS 4 - MODE CONSENTEMENT AVANCÉ (RGPD)
 // Le choix du visiteur est géré par js/site-widgets.js (bandeau cookies).
 //   - Avant l'acceptation : AUCUN cookie, AUCUN identifiant. Google reçoit seulement
 //     des signaux anonymes (sans cookie) qui permettent d'estimer l'audience et le pays.

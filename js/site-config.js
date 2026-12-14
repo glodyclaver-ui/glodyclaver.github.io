@@ -1,6 +1,6 @@
 /*
   ============================================================
-  CONFIGURATION DU SITE  —  le seul fichier à modifier
+  CONFIGURATION DU SITE  -  le seul fichier à modifier
   pour changer les liens, le numéro WhatsApp ou le message.
   ============================================================
 */

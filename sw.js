@@ -2,7 +2,7 @@
   ============================================================
   TEMPLATED
   @glody claver
-  3.0 license (glody_claver/license)
+  3.0 license (glody-claver/license)
 
   SERVICE WORKER - VERSION 4
   PWA / CACHE / OFFLINE / PERFORMANCE
@@ -324,4 +324,4 @@ self.addEventListener('message', event => {
     event.waitUntil(self.skipWaiting());
   }
 
-});
+});

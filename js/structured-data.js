@@ -131,7 +131,7 @@
 
                 "@id": SITE_URL + "#service",
 
-                "name": "Glody-Claver — Solutions digitales et informatiques",
+                "name": "Glody-Claver - Solutions digitales et informatiques",
 
                 "url": SITE_URL,
 
@@ -875,4 +875,4 @@
     }
 
 
-})();
+})();

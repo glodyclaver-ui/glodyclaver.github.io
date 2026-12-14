@@ -1,5 +1,5 @@
 /* ============================================================
-   JAVASCRIPT GLOBAL 4.0 — VERSION OPTIMISÉE
+   JAVASCRIPT GLOBAL 4.0 - VERSION OPTIMISÉE
    Auteur : Glody Claver
    Objectif : Performance, accessibilité, stabilité et sécurité
 ============================================================ */
@@ -812,7 +812,7 @@
                         : '';
 
                     title.textContent = second
-                        ? `${first} — ${second}`
+                        ? `${first} - ${second}`
                         : first;
                 }
 
@@ -1048,7 +1048,7 @@
     }
 
     /* ========================================================
-       17. GOOGLE ANALYTICS — VERSION RESPECTUEUSE DE LA VIE PRIVÉE
+       17. GOOGLE ANALYTICS - VERSION RESPECTUEUSE DE LA VIE PRIVÉE
     ======================================================== */
 
     function trackEvent(eventName, parameters = {}) {
@@ -1145,7 +1145,7 @@
     }
 
     /* ========================================================
-       18. SCROLLREVEAL — ANIMATIONS OPTIMISÉES
+       18. SCROLLREVEAL - ANIMATIONS OPTIMISÉES
     ======================================================== */
 
     function initScrollReveal() {
