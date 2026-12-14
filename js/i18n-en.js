@@ -1,6 +1,6 @@
 /* Dictionnaire FR -> EN (généré) : clé = texte français exact du site. À modifier librement. */
 window.GC_I18N_EN = {
- "Glody-Claver - Développeur & Data Analyst à Kinshasa (RDC)": "Glody-Claver - Developer & Data Analyst in Kinshasa (DRC)",
+ "Glody-Claver | Développeur &amp; Data Analyst à Kinshasa (RDC)": "Glody-Claver | Developer & Data Analyst in Kinshasa (DRC)",
  "Glody-Claver, développeur, data analyst et expert IT à Kinshasa (RDC) : sites web, logiciels, bases de données, réseaux, design. Demandez un devis.": "Glody-Claver, developer, data analyst and IT expert in Kinshasa (DRC): websites, software, databases, networks, design. Request a quote.",
  "Retour en haut de la page": "Back to top",
  "Je suis ravi de vous accueillir dans mon espace créatif. Ce site est une vitrine de mon parcours, de mes compétences professionnelles et de ma passion pour les nouvelles technologies.": "I am delighted to welcome you to my creative space. This site showcases my background, my professional skills and my passion for new technologies.",
