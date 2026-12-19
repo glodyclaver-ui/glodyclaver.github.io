@@ -9666,3 +9666,34 @@ et « En-tête : boutons langue + thème »)
     gap: 0.8rem;
   }
 }
+
+
+/* ==========================================================================
+   FORMATION : liste complete et ligne continue  +  BOUTON "HAUT DE PAGE" ROND
+   ========================================================================== */
+.parcours-edu .timeline-scroll {
+  max-height: none !important;
+  overflow: visible !important;
+  padding-right: 4px;
+}
+.parcours-edu .timeline-viewport::after { display: none; }
+.parcours-edu .timeline-item:last-child { margin-bottom: 0; }
+
+/* Bouton retour en haut : rond, meme taille et meme axe que le bouton WhatsApp */
+.scrollUp-btn {
+  right: 2.3rem;
+  width: 42px;
+  height: 42px;
+  font-size: 1.8rem;
+  border-radius: 50%;
+  color: #ffffff;
+  background: var(--grad-brand-strong, linear-gradient(135deg, #0066ff, #0050d8));
+  box-shadow: 0 6px 16px rgba(0, 80, 216, 0.35);
+}
+.scrollUp-btn .scrollUp-icon { opacity: 1; }
+.scrollUpBtn-active { bottom: 2.4rem !important; }
+html[data-theme="dark"] .scrollUp-btn { background: var(--grad-brand-strong, #0066ff); color: #ffffff; }
+@media screen and (max-width: 768px) {
+  .scrollUp-btn { right: 1.7rem; width: 40px; height: 40px; }
+  .scrollUpBtn-active { bottom: 2rem !important; }
+}

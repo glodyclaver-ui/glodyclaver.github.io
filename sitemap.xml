@@ -4,7 +4,7 @@
 
   <url>
     <loc>https://glodyclaver-ui.github.io/glodyclaver.github.io/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -44,7 +44,7 @@
       <image:title>Affiche de communication digitale n°3</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://glodyclaver-ui.github.io/glodyclaver.github.io/images/portfolio/Logo/Parcours/Parcours.png</image:loc>
+      <image:loc>https://glodyclaver-ui.github.io/glodyclaver.github.io/images/portfolio/Logo/Parcours/Parcours.webp</image:loc>
       <image:title>Logo Parcours, identité visuelle réalisée par Glody-Claver</image:title>
     </image:image>
     <image:image>
@@ -52,7 +52,7 @@
       <image:title>Logo Honnette établissement, identité visuelle réalisée par Glody-Claver</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://glodyclaver-ui.github.io/glodyclaver.github.io/images/portfolio/Logo/Decouverte%20Inspiration/Decouverte%20Inspiration.png</image:loc>
+      <image:loc>https://glodyclaver-ui.github.io/glodyclaver.github.io/images/portfolio/Logo/Decouverte%20Inspiration/Decouverte%20Inspiration.webp</image:loc>
       <image:title>Logo Découverte Inspiration, identité visuelle réalisée par Glody-Claver</image:title>
     </image:image>
     <image:image>
@@ -60,19 +60,19 @@
       <image:title>Analyseur CV ATS : application web d'analyse et d'optimisation de CV par Glody-Claver</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://glodyclaver-ui.github.io/glodyclaver.github.io/images/portfolio/Logiciel/logi3.png</image:loc>
+      <image:loc>https://glodyclaver-ui.github.io/glodyclaver.github.io/images/portfolio/Logiciel/logi3.webp</image:loc>
       <image:title>Capture d'écran d'un logiciel développé, interface n°4</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://glodyclaver-ui.github.io/glodyclaver.github.io/images/portfolio/Logiciel/logi5.png</image:loc>
+      <image:loc>https://glodyclaver-ui.github.io/glodyclaver.github.io/images/portfolio/Logiciel/logi5.webp</image:loc>
       <image:title>Capture d'écran d'un logiciel développé, interface n°5</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://glodyclaver-ui.github.io/glodyclaver.github.io/images/portfolio/Logiciel/logi6.png</image:loc>
+      <image:loc>https://glodyclaver-ui.github.io/glodyclaver.github.io/images/portfolio/Logiciel/logi6.webp</image:loc>
       <image:title>Capture d'écran d'un logiciel développé, interface n°6</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://glodyclaver-ui.github.io/glodyclaver.github.io/images/portfolio/Logiciel/logi3-1.png</image:loc>
+      <image:loc>https://glodyclaver-ui.github.io/glodyclaver.github.io/images/portfolio/Logiciel/logi3-1.webp</image:loc>
       <image:title>Capture d'écran d'un logiciel développé, interface n°7</image:title>
     </image:image>
     <image:image>
@@ -116,11 +116,11 @@
       <image:title>Glody-Claver, designer : couverture et mise en page du livret Neuroanatomie clinique et organes des sens</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://glodyclaver-ui.github.io/glodyclaver.github.io/images/portfolio/Logo/Gestion%20entreprise/logo-gestion-entreprise.png</image:loc>
+      <image:loc>https://glodyclaver-ui.github.io/glodyclaver.github.io/images/portfolio/Logo/Gestion%20entreprise/logo-gestion-entreprise.webp</image:loc>
       <image:title>Logo Gestion entreprise, identité visuelle réalisée par Glody-Claver</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://glodyclaver-ui.github.io/glodyclaver.github.io/images/portfolio/Logo/NeuroSphere/NeuroSphere.png</image:loc>
+      <image:loc>https://glodyclaver-ui.github.io/glodyclaver.github.io/images/portfolio/Logo/NeuroSphere/NeuroSphere.webp</image:loc>
       <image:title>Logo NeuroSphère, identité visuelle réalisée par Glody-Claver</image:title>
     </image:image>
     <image:image>
@@ -138,6 +138,18 @@
     <image:image>
       <image:loc>https://glodyclaver-ui.github.io/glodyclaver.github.io/images/portfolio/Site-web/web15.webp</image:loc>
       <image:title>Vigil Gestion - plateforme, suit chaque équipement de sa commande à sa mise au rebut (QR code, attributions, garanties, amortissement)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://glodyclaver-ui.github.io/glodyclaver.github.io/images/portfolio/Jeu/jeu1.webp</image:loc>
+      <image:title>Jeu J2ME en 3D art</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://glodyclaver-ui.github.io/glodyclaver.github.io/images/portfolio/Site-web/web16.webp</image:loc>
+      <image:title>DocShield - Protection locale de documents PDF &amp; images</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://glodyclaver-ui.github.io/glodyclaver.github.io/images/portfolio/Site-web/web17.webp</image:loc>
+      <image:title>Mabele Sûr · carte des zones à risque (RDC)</image:title>
     </image:image>
   </url>
 

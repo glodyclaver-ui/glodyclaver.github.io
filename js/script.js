@@ -1518,6 +1518,28 @@
 
             if (!scroller || !timeline || !fill || !items.length) return;
 
+            // FORMATION : liste complete (aucune carte coupee), une seule ligne continue.
+            // La ligne bleue suit le defilement de la page.
+            if (viewport.closest('.parcours-edu')) {
+                scroller.style.maxHeight = 'none';
+                viewport.classList.add('is-end');
+
+                const followPage = () => {
+                    const reach = window.innerHeight * 0.6 - timeline.getBoundingClientRect().top;
+                    const h = Math.max(0, Math.min(timeline.offsetHeight, reach));
+
+                    fill.style.height = Math.round(h) + 'px';
+                    items.forEach(item => {
+                        item.classList.toggle('is-reached', item.offsetTop + 42 <= reach);
+                    });
+                };
+
+                window.addEventListener('scroll', followPage, { passive: true });
+                window.addEventListener('resize', followPage);
+                followPage();
+                return;
+            }
+
             function setHeight() {
                 // 2 éléments visibles (limité à la hauteur de l'écran sur mobile)
                 const last = items[Math.min(2, items.length) - 1];
